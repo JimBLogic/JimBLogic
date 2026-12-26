@@ -1,60 +1,39 @@
 # Jaime Ramsden de Frutos | Junior SOC & Blue Team
 
-Bilingual Spanish-English cybersecurity candidate based in Menorca, Spain. I build practical defensive projects around Linux, networking, monitoring, automation, cloud identity and incident-response fundamentals.
+Bilingual Spanish-English cybersecurity candidate based in Menorca, Spain. I'm building practical, reproducible projects in defensive security, threat intelligence, Linux, monitoring, automation and cloud foundations.
 
-My goal is to contribute to a **SOC Tier 1, Junior Cybersecurity Analyst or Blue Team** role while continuing to develop through documented and reproducible work.
+**Seeking a SOC Tier 1, Junior Cybersecurity Analyst or Blue Team role.** My portfolio separates completed training, local lab observations, research results and professional experience.
 
-[Portfolio](https://jimblogic.github.io/) · [LinkedIn](https://www.linkedin.com/in/jimblogic/) · [TryHackMe](https://tryhackme.com/p/JimBLogic)
+[Current portfolio](https://portfolio.jimblogic.chatgpt.site/) · [CV](https://portfolio.jimblogic.chatgpt.site/documents/Jaime-Ramsden-de-Frutos-CV.pdf) · [LinkedIn](https://www.linkedin.com/in/jimblogic/) · [TryHackMe](https://tryhackme.com/p/JimBLogic)
 
----
+## Selected projects
 
-## Featured projects
-
-### [Defensive Homelab Blue Team](https://github.com/JimBLogic/defensive-homelab-blue-team)
-A Raspberry Pi 4 and SSD-based defensive lab focused on Linux, Docker, service exposure, metrics, logging, hardening, backups and incident-response exercises.
-
-### [CyberDailyLog](https://github.com/JimBLogic/CyberDailyLog)
-An automated 24-hour Blue Team intelligence pipeline that collects trusted sources, enriches vulnerability data, ranks actionable developments and publishes reproducible Markdown and JSON reports.
-
-### [Austrian Business Cycle Monitor](https://github.com/JimBLogic/AustrianBusinessCycleMonitor)
-A full-stack economic monitoring project combining Python, Flask, React, TypeScript and primary-source data, with an emphasis on provenance and verifiability.
-
-### [Portfolio website](https://github.com/JimBLogic/jimblogic.github.io)
-The source for my multilingual cybersecurity portfolio, project documentation, verified training and professional background.
-
----
+| Project | What to inspect |
+|---|---|
+| **[CyberDailyLog](https://cyberdailylog.jimblogic.chatgpt.site/)** | Defensive threat-intelligence pipeline: source provenance, CVE prioritisation, validated reports and explicit freshness. [Source](https://github.com/JimBLogic/CyberDailyLog) · [Historical report](https://github.com/JimBLogic/CyberDailyLog/blob/main/reports/latest.md) |
+| **[Defensive Homelab Blue Team](https://github.com/JimBLogic/defensive-homelab-blue-team)** | Linux, Docker, monitoring, hardening and incident-response learning. A WSL2/Docker Desktop pilot was observed locally; Raspberry Pi deployment and full Exercise 001 remain unverified. [WSL2 validation](https://github.com/JimBLogic/defensive-homelab-blue-team/pull/14) · [FS-001 evidence and limitations](https://github.com/JimBLogic/defensive-homelab-blue-team/pull/18) |
+| **[BrangeCycle](https://brangecycle.jimblogic.chatgpt.site/)** | Educational macroeconomic dashboard exploring data provenance, derived indicators and source freshness. Its predecessor, [ABCM](https://github.com/JimBLogic/AustrianBusinessCycleMonitor), remains historical research. Not financial advice. |
+| **[Portfolio](https://github.com/JimBLogic/jimblogic.github.io)** and **[Interactive Lab 3D](https://lab.jimblogic.chatgpt.site/)** | Multilingual presentation, accessibility and privacy controls; the portfolio retains separate static and Sites build adapters. [Current public portfolio](https://portfolio.jimblogic.chatgpt.site/) |
+| **[SatsIsfactory](https://github.com/JimBLogic/SatsIsfactory)** | Experimental Bitcoin, Lightning and Nostr research with isolated Regtest operations, local fixtures and offline checks. No real funds, human arbitration, economic viability or production readiness proven. [Evidence map](https://github.com/JimBLogic/SatsIsfactory/blob/main/docs/evidence-map.md) |
 
 ## Technical focus
 
-- **Defensive security:** log and network analysis, service baselining, vulnerability triage, threat intelligence, digital forensics and incident-response fundamentals
-- **Infrastructure:** Linux, Docker, Raspberry Pi, DNS, VPNs, monitoring, backups and secure configuration
-- **Automation:** Python, Bash, GitHub Actions, structured JSON feeds, schemas, validation and tests
-- **Cloud and identity:** AWS foundations, IAM, IAM Identity Center, SCIM and least-privilege design
-- **Tools:** Wireshark, Suricata, Splunk, Greenbone, PowerShell, Kali Linux and OSINT tooling
-
-## How I work
-
-I prefer small, reviewable changes; safe defaults; reproducible setup instructions; clear trust boundaries; and evidence that can be checked.
-
-## Current development
-
-- Turning the defensive homelab into an operated and documented monitoring environment
-- Improving CyberDailyLog as a reusable intelligence feed for portfolios and dashboards
-- Deepening SOC analysis, Linux, networking, SIEM and AWS knowledge
-- Building a focused portfolio for junior defensive-security opportunities
+- **Defensive security:** log and network analysis, vulnerability triage, threat intelligence, incident-response fundamentals and reproducible evidence.
+- **Infrastructure:** Linux, Docker, service baselining, monitoring, backups and secure configuration.
+- **Automation:** Python, Bash, PowerShell, structured JSON feeds and test/validation workflows.
+- **Cloud:** AWS foundations, IAM and least-privilege design.
 
 ## Training
 
-- Security Blue Team — Junior Analyst Pathway
-- UpgradeHub — Cybersecurity, Ethical Hacking and Cloud bootcamp
-- Cisco — Cyber Threat Management and Introduction to Cybersecurity
-- AWS Cloud Practitioner training in progress
-- Additional training in threat intelligence, digital forensics, OSINT, Bash, Python and defensive operations
+- UpgradeHub — Cybersecurity, Ethical Hacking & Cloud bootcamp (350 hours).
+- Security Blue Team — Junior Analyst Pathway.
+- Cisco — Cyber Threat Management and Introduction to Cybersecurity.
+- AWS Cloud Practitioner preparation; AIF-C01 attempted, not passed. Training badges are not earned AWS certifications.
 
-[View verified certifications and supporting evidence](https://jimblogic.github.io/#certifications)
+[Explore training and certification evidence](https://portfolio.jimblogic.chatgpt.site/certifications/)
 
----
+## How I work
 
-## Contact
+Small, reviewable changes; explicit trust boundaries; safe defaults; reproducible setup instructions; honest limitations. A documented test is evidence of what was exercised, not a blanket claim of security.
 
-Professional contact details are available through my [portfolio](https://jimblogic.github.io/) and [LinkedIn](https://www.linkedin.com/in/jimblogic/).
+Professional contact details are available on my [portfolio](https://portfolio.jimblogic.chatgpt.site/) and [LinkedIn](https://www.linkedin.com/in/jimblogic/). The [GitHub Pages edition](https://jimblogic.github.io/) is a historical deployment, not the maintained portfolio.
