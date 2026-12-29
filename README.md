@@ -32,6 +32,15 @@ Bilingual Spanish-English cybersecurity candidate based in Menorca, Spain. I'm b
 
 [Explore training and certification evidence](https://jimblogic.github.io/certifications/)
 
+**Learning evidence repositories (coursework and certificates, not original products):**
+
+- [Security Blue Team learning journey](https://github.com/JimBLogic/Security-Blue-Team-Learning-Journey-Certificates)
+- [Cybrary learning certificates and labs](https://github.com/JimBLogic/Cybrary-IT-Cybersecurity-Certificates-and-Labs)
+- [AWS, IBM and MCSI learning evidence](https://github.com/JimBLogic/AWS-IBM-Skills-Build-KCCS-Moss-Cibersecurity-Institute)
+- [TryHackMe and Hack The Box learning journey](https://github.com/JimBLogic/TryHackme-HackTheBox)
+
+Third-party forks are reference material and are not listed above as my original projects.
+
 ## How I work
 
 Small, reviewable changes; explicit trust boundaries; safe defaults; reproducible setup instructions; honest limitations. A documented test is evidence of what was exercised, not a blanket claim of security.
