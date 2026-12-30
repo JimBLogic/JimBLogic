@@ -28,10 +28,10 @@ Bilingual Spanish-English cybersecurity candidate based in Menorca, Spain. I'm b
 
 ## Training
 
-- UpgradeHub — Cybersecurity, Ethical Hacking & Cloud bootcamp (350 hours).
-- Security Blue Team — Junior Analyst Pathway.
-- Cisco — Cyber Threat Management and Introduction to Cybersecurity.
-- AWS Cloud Practitioner preparation; AIF-C01 attempted, not passed. Training badges are not earned AWS certifications.
+- [UpgradeHub](https://www.upgrade-hub.com/bootcamp/curso-ciberseguridad-hacking-cloud/) — Cybersecurity, Ethical Hacking & Cloud bootcamp (350 hours).
+- Security Blue Team — [Junior Analyst Pathway](https://www.centri.org/courses/blue-team-junior-analyst-pathway-bundle) (provider now Centri).
+- Cisco — [Cyber Threat Management](https://www.netacad.com/courses/cyber-threat-management?courseLang=en-US) and [Introduction to Cybersecurity](https://www.netacad.com/courses/introduction-to-cybersecurity?courseLang=en-US).
+- [AWS training](https://aws.amazon.com/training/digital/immersive-learning/) — Cloud Practitioner preparation; AIF-C01 attempted, not passed. Training badges are not earned AWS certifications.
 
 [Explore training and certification evidence](https://jimblogic.github.io/certifications/)
 
@@ -47,5 +47,7 @@ Third-party forks are reference material and are not listed above as my original
 ## How I work
 
 Small, reviewable changes; explicit trust boundaries; safe defaults; reproducible setup instructions; honest limitations. A documented test is evidence of what was exercised, not a blanket claim of security.
+
+**Attribution and reuse.** When I reference or reuse third-party work, I link to the original source and identify its creator, title, applicable licence and modifications where known. Credit is not permission: I check licence terms and retain required notices before redistribution. Unverified rights are not treated as granted. Course names, logos and certificates identify their issuers, not my own creations or endorsements. See the [Creative Commons attribution guidance (TASL)](https://wiki.creativecommons.org/wiki/Recommended_practices_for_attribution) and [GitHub licensing guidance](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository).
 
 Professional contact details are available on my [portfolio](https://jimblogic.github.io/) and [LinkedIn](https://www.linkedin.com/in/jimblogic/). [Sites](https://portfolio.jimblogic.chatgpt.site/) remains the alternative public preview and backup.

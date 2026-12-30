@@ -28,10 +28,10 @@ Profesional bilingüe español-inglés en formación en ciberseguridad, resident
 
 ## Formación
 
-- UpgradeHub — Bootcamp de ciberseguridad, hacking ético y nube (350 horas).
-- Security Blue Team — Junior Analyst Pathway.
-- Cisco — Cyber Threat Management e Introduction to Cybersecurity.
-- Preparación de AWS Cloud Practitioner; AIF-C01 realizado sin superar el examen. Las insignias formativas no equivalen a certificaciones de AWS obtenidas.
+- [UpgradeHub](https://www.upgrade-hub.com/bootcamp/curso-ciberseguridad-hacking-cloud/) — Bootcamp de ciberseguridad, hacking ético y nube (350 horas).
+- Security Blue Team — [Junior Analyst Pathway](https://www.centri.org/courses/blue-team-junior-analyst-pathway-bundle) (actualmente, Centri).
+- Cisco — [Cyber Threat Management](https://www.netacad.com/courses/cyber-threat-management?courseLang=en-US) e [Introduction to Cybersecurity](https://www.netacad.com/courses/introduction-to-cybersecurity?courseLang=en-US).
+- [Formación de AWS](https://aws.amazon.com/training/digital/immersive-learning/) — preparación de Cloud Practitioner; AIF-C01 realizado sin superar el examen. Las insignias formativas no equivalen a certificaciones de AWS obtenidas.
 
 [Consultar evidencias de formación y certificaciones](https://jimblogic.github.io/certifications/)
 
@@ -47,5 +47,7 @@ Los forks de terceros son material de referencia y no figuran arriba como proyec
 ## Cómo trabajo
 
 Cambios pequeños y revisables; límites de confianza explícitos; configuraciones seguras por defecto; instrucciones reproducibles; limitaciones honestas. Una prueba documentada demuestra lo que se ha comprobado, no constituye una garantía general de seguridad.
+
+**Atribución y reutilización.** Cuando cito o reutilizo trabajos ajenos, enlazo la fuente original e identifico su autor, título, licencia aplicable y modificaciones, cuando se conocen. Dar crédito no equivale a tener permiso: reviso la licencia y conservo los avisos exigidos antes de redistribuir material. No doy por concedidos derechos que no he verificado. Los nombres de cursos, logotipos y certificados identifican a sus emisores; no son obras propias ni implican respaldo. Consulta las [recomendaciones de atribución de Creative Commons (TASL)](https://wiki.creativecommons.org/wiki/Recommended_practices_for_attribution) y la [guía de licencias de GitHub](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository).
 
 Mis datos de contacto profesionales están disponibles en mi [portfolio](https://jimblogic.github.io/) y [LinkedIn](https://www.linkedin.com/in/jimblogic/). [Sites](https://portfolio.jimblogic.chatgpt.site/) sigue siendo la alternativa pública de vista previa y respaldo.
