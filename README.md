@@ -1,5 +1,7 @@
 # Jaime Ramsden de Frutos | Junior SOC & Blue Team
 
+**English** · [Español](README.es.md)
+
 Bilingual Spanish-English cybersecurity candidate based in Menorca, Spain. I'm building practical, reproducible projects in defensive security, threat intelligence, Linux, monitoring, automation and cloud foundations.
 
 **Seeking a SOC Tier 1, Junior Cybersecurity Analyst or Blue Team role.** My portfolio separates completed training, local lab observations, research results and professional experience.
@@ -12,8 +14,8 @@ Bilingual Spanish-English cybersecurity candidate based in Menorca, Spain. I'm b
 |---|---|
 | **[CyberDailyLog](https://cyberdailylog.jimblogic.chatgpt.site/)** | Defensive threat-intelligence pipeline: source provenance, CVE prioritisation, validated reports and explicit freshness. [Source](https://github.com/JimBLogic/CyberDailyLog) · [Historical report](https://github.com/JimBLogic/CyberDailyLog/blob/main/reports/latest.md) |
 | **[Defensive Homelab Blue Team](https://github.com/JimBLogic/defensive-homelab-blue-team)** | Linux, Docker, monitoring, hardening and incident-response learning. A WSL2/Docker Desktop pilot was observed locally; Raspberry Pi deployment and full Exercise 001 remain unverified. [WSL2 validation](https://github.com/JimBLogic/defensive-homelab-blue-team/pull/14) · [FS-001 evidence and limitations](https://github.com/JimBLogic/defensive-homelab-blue-team/pull/18) |
-| **[Firmware Integrity Baseline](https://github.com/JimBLogic/firmware-integrity-baseline)** | Bilingual public documentation preview for defensive firmware assessment research. Eight conceptual diagrams; physical Windows, Debian and Raspberry Pi checks and executable release remain pending. [Español](https://github.com/JimBLogic/firmware-integrity-baseline/blob/main/README.es.md) |
-| **[BrangeCycle](https://brangecycle.jimblogic.chatgpt.site/)** | Educational macroeconomic dashboard exploring data provenance, derived indicators and source freshness. Its predecessor, [ABCM](https://github.com/JimBLogic/AustrianBusinessCycleMonitor), remains historical research. Not financial advice. |
+| **[Firmware Integrity Baseline](https://github.com/JimBLogic/firmware-integrity-baseline)** | Bilingual defensive firmware research with eight conceptual diagrams and a public offline Python demo comparing fictional observations. Native device collection and physical Windows, Debian and Raspberry Pi checks remain pending. [Español](https://github.com/JimBLogic/firmware-integrity-baseline/blob/main/README.es.md) |
+| **[BrangeCycle](https://brangecycle.jimblogic.chatgpt.site/)** | Educational macroeconomic dashboard exploring data provenance, derived indicators and source freshness. [Source](https://github.com/JimBLogic/brangecycle). Its predecessor, [ABCM](https://github.com/JimBLogic/AustrianBusinessCycleMonitor), remains historical research. Not financial advice. |
 | **[Portfolio](https://github.com/JimBLogic/jimblogic.github.io)** and **[Interactive Lab 3D](https://lab.jimblogic.chatgpt.site/)** | Multilingual presentation, accessibility and privacy controls; the portfolio retains separate static and Sites build adapters. [Production portfolio](https://jimblogic.github.io/) · [Sites backup](https://portfolio.jimblogic.chatgpt.site/) |
 | **[SatsIsfactory](https://github.com/JimBLogic/SatsIsfactory)** | Experimental Bitcoin, Lightning and Nostr research with isolated Regtest operations, local fixtures and offline checks. No real funds, human arbitration, economic viability or production readiness proven. [Evidence map](https://github.com/JimBLogic/SatsIsfactory/blob/main/docs/evidence-map.md) |
 
